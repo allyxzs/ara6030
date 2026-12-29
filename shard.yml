@@ -1,0 +1,10 @@
+name: ara6030
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Housing & Condominium Curator — Organizer for keys, doorman and deliveries (ARA 6030, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6030:
+    main: src/main.cr
